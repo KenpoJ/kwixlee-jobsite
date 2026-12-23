@@ -24,26 +24,33 @@
         pointer-events: none;
     }
 
-    .eyebrow {
-        .stk-block-heading__text {
-            padding-bottom: 0;
-            color: $color__gray-light;
-            text-transform: uppercase;
-            &:before {
-                content: '';
-                display: block;
-                height: 4px;
-                width: 20%;
-                background-color: $color__primary;
-            }
-        }
-    }
     h1.stk-block-heading__text {
         font-size: 8rem;
         font-weight: 900;
         line-height: 1em;
         color: $color__gray-light;
         text-transform: uppercase;
+    }
+}
+.eyebrow {
+    .stk-block-heading__text {
+        padding-bottom: 0;
+        color: $color__gray-light;
+        text-transform: uppercase;
+        &:before {
+            content: '';
+            display: block;
+            height: 4px;
+            width: 20%;
+            background-color: $color__primary;
+        }
+    }
+}
+.bg-primary {
+    .stk-block-heading__text {
+        &:before {
+            background-color: $color__gray-light;
+        }
     }
 }
 .highlight {

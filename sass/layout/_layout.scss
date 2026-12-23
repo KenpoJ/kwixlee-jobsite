@@ -23,6 +23,13 @@ section,
 .section-dark {
     color: $color__gray-light;
 }
+.bg-primary {
+    padding: 2rem 0;
+    background-color: $color__primary;
+}
+.bg-light {
+    padding: 2rem 0;
+}
 
 .stk--inner-svg svg:last-child:not(.ugb-custom-icon):not(.stk-custom-icon), 
 .stk--inner-svg svg:last-child:not(.ugb-custom-icon):not(.stk-custom-icon) 
@@ -40,6 +47,20 @@ summary {
 }
 .stk-block.stk-block-column.stk-column>.stk-column-wrapper {
     margin: 0;
+}
+
+.stk-block-posts {
+    .stk-block-posts__title {
+        a {
+            color: $color__gray-dark;
+            &:hover {
+                color: $color__primary;
+            }
+        }
+    }
+    .stk-block-posts__category {
+        margin-top: auto;
+    }
 }
 
 // .entry-header {
