@@ -1,0 +1,67 @@
+iframe {
+    
+}
+
+#multi-step-form {
+    .fw-step-block {
+        margin-bottom: 1.5rem !important;
+    }
+    .fw-wizard-step {
+        background: #E9E9E9;
+
+        &.fw-current {
+            display: flex !important;
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            .fw-step-part {
+                // max-width: 49%;
+                margin-bottom: 2rem;
+                padding: 1rem !important;
+                flex: 0 1 49%;
+            }
+        }
+    }
+    .fw-wizard-step-container {
+        color: $color__gray-dark;
+    }
+    &.fw-large-container {
+        ul.fw-progress-bar {
+            .fw-progress-step {
+                .fw-txt-ellipsis {
+                    color: $color__gray-light !important;
+                    display: none;
+                }
+                li.fw-active {
+                    .fw-txt-ellipsis {
+                        color: $color__primary !important;
+                        display: inline-block !important;
+                    }
+                }
+            }
+        }
+    }
+    .fw-plain-layout {
+        .fa.form-control-feedback {
+            left: 2rem !important;
+            color: darken($color__gray-light, 20%);
+        }
+    }
+    .fw-text-input,
+    .fw-textarea {
+        font-size: 1rem !important;
+    }
+    .fw-text-input {
+        height: 3.5rem !important;
+        border-radius: 5px !important;
+    }
+    .fw-input-container {
+        input {
+            padding: 1rem 2.5rem 1rem 3.5rem !important;
+            // height: 2rem !important;
+        }
+    }
+    .fa.form-control-feedback {
+        margin-top: 1.2rem !important;
+    }
+}

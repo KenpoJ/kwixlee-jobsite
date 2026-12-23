@@ -1,0 +1,30 @@
+a {
+    color: $color__primary;
+    text-decoration: none;
+    transition: .25s;
+
+    &:hover {
+        color: $color__gray-light;
+    }
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    color: $color__gray-light;
+    text-decoration: none;
+    background: lighten($color__gray-dark, 10%);
+    @include border-radius();
+    transition: .25s;
+
+    &:hover {
+        background: $color__gray-dark;
+    }
+}
+.btn-primary {
+    background: $color__primary;
+
+    &:hover {
+        color: $color__gray-light;
+        background: darken($color__primary, 10%) !important;
+    }
+}

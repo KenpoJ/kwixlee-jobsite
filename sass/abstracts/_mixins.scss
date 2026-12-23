@@ -1,0 +1,19 @@
+// Center block
+@mixin center-block {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+// Column width with margin
+@mixin column-width($numberColumns: 3) {
+	width: map-get($columns, $numberColumns) - ( ( $columns__margin * ( $numberColumns - 1 ) ) / $numberColumns );
+}
+
+@mixin box-shadow($color: rgba(0, 0, 0, 0.5), $x: 5px, $y: 5px, $blur: 20px, $spread: 0) {
+	box-shadow: $x $y $blur $spread $color;
+}
+
+@mixin border-radius($radius: 0.5rem) {
+	border-radius: $radius;
+}

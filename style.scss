@@ -1,0 +1,23 @@
+/**
+ * Theme Name: Kwixlee Jobsite
+ * Template:   blocksy
+*/
+ 
+@import 'sass/abstracts/variables';
+@import 'sass/abstracts/mixins';
+@import 'sass/abstracts/typography';
+
+@import 'sass/headings';
+
+@import 'sass/layout/layout';
+@import 'sass/layout/heroes';
+// @import 'sass/layout/buttons';
+// @import 'sass/layout/forms';
+
+.content-container {
+    max-width: 1290px;
+    margin: 0 auto;
+}
+.statistics {
+    display: none !important;
+}

@@ -1,0 +1,34 @@
+.eyebrow {
+    .stk-block-heading__text {
+        padding-bottom: 0;
+        color: $color__gray-light;
+        text-transform: uppercase;
+        &:before {
+            content: '';
+            display: block;
+            height: 4px;
+            width: 20%;
+            background-color: $color__primary;
+        }
+    }
+}
+
+.special-heading {
+    .stk-block-heading__text {
+        font-size: 6rem;
+        line-height: 1em;
+        color: $color__gray-light;
+        text-transform: uppercase;
+    }
+}
+
+// .post-498,
+// .post-496,
+// .post-644,
+// .post-650,
+// .post-646,
+// .post-648 {
+//     .hero-section {
+//         display: none;
+//     }
+// }
